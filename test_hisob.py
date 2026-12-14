@@ -10,4 +10,4 @@ def test_ayir():
 
 
 def test_kopaytir():
-    assert kopaytir(4, 3) == 13
+    assert kopaytir(4, 3) == 12
